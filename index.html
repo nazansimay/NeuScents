@@ -1,31 +1,107 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#faf7f4">
-  <meta name="description" content="Find your signature scent with NeuScents, Manchester's memory-inspired perfumery.">
+  <meta name="theme-color" content="#f8f3ed">
+  <meta name="description" content="Find a fragrance inspired by the moments, moods and memories that make you you. Discover NeuScents.">
   <title>NeuScents — Find the feeling. Keep the memory.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="announcement">A little more personal. A little more you. <a href="#finder">Find your scent <span>↗</span></a></div>
-  <header class="header"><a class="wordmark" href="#home" aria-label="NeuScents home">neu<span>scents</span><i>®</i></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav class="nav" aria-label="Main navigation"><a href="#home">Home</a><a href="#finder">Discover your scent</a><a href="#story">Our story</a><a href="#collection">The collection</a><a href="#memory">Memory lane</a><a href="#contact">Contact</a></nav><a class="header-cta" href="#finder">Find your signature <span>↗</span></a><button class="bag" aria-label="Shopping bag">Bag <span class="bag-count">0</span></button></header>
+  <div class="announcement">A fragrance for the parts of you that stay <span>✳</span> <a href="#finder">Find your scent <b>↗</b></a></div>
+  <header class="header">
+    <a class="wordmark" href="#home" aria-label="NeuScents home">NeuScents<span>®</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">Menu <i>＋</i></button>
+    <nav class="nav" aria-label="Main navigation"><a href="#collection">The collection</a><a href="#finder">Find your scent</a><a href="#memory">Memory gifting</a><a href="#story">Our world</a></nav>
+    <a class="header-cta" href="#finder">Take the scent finder <span>↗</span></a>
+  </header>
+
   <main>
-    <section class="hero" id="home"><div class="hero-photo" role="img" aria-label="Perfume among flowers in soft afternoon light"></div><div class="hero-wash"></div><div class="hero-copy"><span class="eyebrow"><span class="tiny-star">✳</span> A fragrance house for the feeling-led</span><h1>Every scent<br>tells a <em>story.</em></h1><p>Discover a fragrance inspired by your personality, preferences and memories. The best ones feel like they’ve always been yours.</p><div class="hero-actions"><a class="button button-dark" href="#finder">Discover your scent <span>↗</span></a><a class="text-link" href="#collection">Explore the collection <span>↗</span></a></div><div class="hero-note"><span class="note-rule"></span> MADE IN MANCHESTER · WORN EVERYWHERE</div></div><div class="hero-index">01 <span>—</span> 03</div><div class="hero-caption">No. 01 — THE AFTERGLOW · EAU DE PARFUM</div></section>
-    <div class="ticker"><div>MADE FOR THE MOMENTS THAT MAKE YOU <span>✳</span> FRAGRANCE, WITH A FEELING <span>✳</span> MADE FOR THE MOMENTS THAT MAKE YOU <span>✳</span> FRAGRANCE, WITH A FEELING <span>✳</span></div></div>
-    <section class="intro" id="story"><div class="intro-mark">n.</div><div class="intro-body"><span class="eyebrow">A different kind of discovery</span><h2>More than a fragrance.<br><em>A feeling you can find again.</em></h2></div><div class="intro-text"><p>We think choosing a perfume should feel like remembering something lovely. NeuScents brings together the notes you’re drawn to, the way you want to feel, and the moments that stay with you.</p><a class="text-link" href="#memory">Get to know us <span>↗</span></a></div></section>
-    <section class="finder" id="finder"><div class="finder-image"><img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=1200&q=85" alt="A glass perfume bottle in warm, natural light"><div class="image-label">YOUR STORY, IN SCENT <span>✳</span></div></div><div class="finder-content"><span class="eyebrow">The NeuScents fragrance finder</span><h2>A scent that<br><em>feels like you.</em></h2><p>A few little questions. A fragrance that feels unmistakably yours. Start with the mood, moment or memory on your mind.</p><div class="progress"><span class="progress-step active">01 <i></i></span><span class="progress-line"></span><span class="progress-step">02 <i></i></span><span class="progress-line"></span><span class="progress-step">03 <i></i></span></div><div class="quiz" aria-live="polite"><span class="question-kicker">FIRST THINGS FIRST</span><h3 id="question">What would you like your scent to feel like?</h3><div class="choices" id="choices"><button data-answer="Warm & comforting">Warm & comforting <span>↗</span></button><button data-answer="Fresh & full of possibility">Fresh & full of possibility <span>↗</span></button><button data-answer="Romantic & a little nostalgic">Romantic & a little nostalgic <span>↗</span></button><button data-answer="Bold & unapologetically me">Bold & unapologetically me <span>↗</span></button></div><div class="quiz-result" id="result" hidden></div></div><span class="quiz-time">TAKES ABOUT A MINUTE <span>·</span> JUST FOR YOU</span></div></section>
-    <section class="collection" id="collection"><div class="section-heading"><div><span class="eyebrow">Little bottles. Big feelings.</span><h2>The fragrance <em>wardrobe.</em></h2></div><a href="#contact" class="text-link">Shop all fragrances <span>↗</span></a></div><div class="product-grid"><article class="product-card"><a class="product-image image-rose" href="#contact"><img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=85" alt="Rose-toned perfume bottle"><span class="product-tag">BESTSELLER</span><span class="quick-add" data-product="The Afterglow">+</span></a><div class="product-info"><div><h3>The Afterglow</h3><p>Soft amber · Blush rose · Skin musk</p></div><span>£68</span></div></article><article class="product-card"><a class="product-image image-cream" href="#contact"><img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=900&q=85" alt="Minimalist fragrance bottle"><span class="product-tag">A QUIET FAVOURITE</span><span class="quick-add" data-product="Sunday, Somewhere">+</span></a><div class="product-info"><div><h3>Sunday, Somewhere</h3><p>Italian bergamot · Green fig · Linen</p></div><span>£68</span></div></article><article class="product-card"><a class="product-image image-plum" href="#contact"><img src="https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?auto=format&fit=crop&w=900&q=85" alt="An elegant dark glass perfume bottle"><span class="product-tag">THE LATE ONE</span><span class="quick-add" data-product="Velvet Hours">+</span></a><div class="product-info"><div><h3>Velvet Hours</h3><p>Black cherry · Saffron · Smoked woods</p></div><span>£74</span></div></article></div></section>
-    <section class="memory" id="memory"><div class="memory-photo"><img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1300&q=85" alt="Golden morning light across a quiet meadow"><span>AN EXERCISE IN REMEMBERING</span></div><div class="memory-copy"><span class="eyebrow">Memory lane</span><h2>Take the long<br>way <em>back.</em></h2><p>Somewhere between the first day of summer and the first note of your favourite song, there’s a scent that takes you back. Tell us where your mind wanders. We’ll meet you there.</p><a href="#finder" class="button button-dark">Find a feeling <span>↗</span></a></div></section>
-    <section class="quote"><span class="eyebrow">A note from our Manchester studio</span><blockquote>“The ones we remember aren’t always the ones we can name. Sometimes, they’re simply <em>the feeling.”</em></blockquote><div class="quote-attribution"><span>— THE NEUSCENTS TEAM</span><span>✳</span><span>NEW CATHEDRAL STREET, MANCHESTER</span></div></section>
-    <section class="newsletter" id="contact"><div><span class="eyebrow">Occasional notes, lovely things.</span><h2>A little something<br><em>for your inbox.</em></h2><p>First dibs on new fragrances, stories worth telling and a welcome treat for your first order.</p></div><form class="newsletter-form"><label for="email">YOUR EMAIL ADDRESS</label><div class="email-row"><input type="email" id="email" placeholder="you@somewhere.com" required><button aria-label="Sign up">↗</button></div><span class="form-message" aria-live="polite">No noise. Just notes you’ll love.</span></form></section>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-rule"></span> The NeuScents Memory Collection</p>
+        <h1>Find the feeling.<br><em>Keep the memory.</em></h1>
+        <p class="hero-intro">Some moments stay with us. Find a fragrance shaped around the people, places and little details you carry.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#finder">Find your fragrance <span>↗</span></a><a class="under-link" href="#collection">Explore the collection</a></div>
+        <div class="hero-foot"><span>Made for you, in Manchester</span><span class="hero-foot-dot">✳</span><span>Worn wherever life takes you</span></div>
+      </div>
+      <a class="hero-image" href="#collection" aria-label="Explore the NeuScents Memory Collection">
+        <img src="assets/memory-discovery-set.webp" alt="NeuScents Memory Collection discovery set in a warm ivory gift box">
+        <span class="photo-stamp">THE MEMORY COLLECTION<br><i>Discovery set</i></span>
+        <span class="image-index">A scent to return to <b>↗</b></span>
+      </a>
+      <span class="hero-side-note">MADE OF MOMENTS &nbsp;·&nbsp; MANCHESTER</span>
+    </section>
+
+    <section class="belief" id="story">
+      <p class="eyebrow">A different kind of fragrance house</p>
+      <div class="belief-grid"><span class="belief-mark">N.</span><h2>It starts with a memory.<br><em>It becomes a part of you.</em></h2><p>We believe the best fragrance is personal. NeuScents brings your memories, moods and favourite notes into a scent that feels like it has always belonged to you.</p></div>
+    </section>
+
+    <section class="finder" id="finder">
+      <div class="finder-aside"><span class="eyebrow">A little intuition goes a long way</span><h2>Meet your<br><em>kind of scent.</em></h2><p>Choose the feeling you want to carry. We’ll point you towards a fragrance family to explore.</p><div class="finder-aside-note"><span>✳</span> A small moment for yourself</div></div>
+      <div class="finder-card">
+        <div class="finder-top"><span>THE SCENT FINDER</span><span id="step-label">ONE QUESTION</span></div>
+        <h3 id="question">What would you like your fragrance to feel like?</h3>
+        <div class="choices" id="choices">
+          <button data-family="Gourmand">Warm and comforting <span>↗</span></button>
+          <button data-family="Fresh">Fresh and full of possibility <span>↗</span></button>
+          <button data-family="Floral">Romantic and a little nostalgic <span>↗</span></button>
+          <button data-family="Oriental / Amber">Bold and unapologetically you <span>↗</span></button>
+          <button data-family="Woody">Grounded and quietly confident <span>↗</span></button>
+          <button data-family="Fruity">Playful and full of colour <span>↗</span></button>
+        </div>
+        <div class="finder-result" id="result" hidden aria-live="polite"></div>
+        <button class="reset-finder" id="reset-finder" hidden>Start again <span>↺</span></button>
+      </div>
+    </section>
+
+    <section class="collection" id="collection">
+      <div class="section-heading"><div><p class="eyebrow">Scent, with a story behind it</p><h2>The Memory<br><em>Collection.</em></h2></div><p>Six fragrance families. A thousand ways to make a scent your own.</p></div>
+      <div class="collection-feature">
+        <div class="bottle-photo"><img src="assets/signature-bottle.webp" alt="NeuScents golden fragrance bottle with the corrected NeuScents label"><span class="bottle-caption">THE SIGNATURE BOTTLE <i>50 ml</i></span></div>
+        <div class="collection-copy"><span class="collection-kicker">A note, a place, a person</span><h3>Wear what<br>you want to <em>remember.</em></h3><p>From a first love to the feeling of getting somewhere new, find a fragrance family to begin your story with.</p><a class="button button-outline" href="#families">Explore the scent families <span>↗</span></a><div class="collection-count"><strong>06</strong><span>ways into<br>your story</span></div></div>
+      </div>
+      <div class="family-heading" id="families"><span class="eyebrow">The fragrance library</span><span>Find a mood to start with <b>↓</b></span></div>
+      <div class="families">
+        <article class="family family-floral"><span class="family-symbol">✳</span><div><h3>Floral</h3><p>The Modern Romantic</p></div><span class="family-arrow">↗</span></article>
+        <article class="family family-fresh"><span class="family-symbol">⌁</span><div><h3>Fresh</h3><p>The Effortless Spirit</p></div><span class="family-arrow">↗</span></article>
+        <article class="family family-woody"><span class="family-symbol">⌇</span><div><h3>Woody</h3><p>The Quiet Sophisticate</p></div><span class="family-arrow">↗</span></article>
+        <article class="family family-gourmand"><span class="family-symbol">◒</span><div><h3>Gourmand</h3><p>The Comfort Seeker</p></div><span class="family-arrow">↗</span></article>
+        <article class="family family-amber"><span class="family-symbol">✴</span><div><h3>Oriental / Amber</h3><p>The Alluring Individual</p></div><span class="family-arrow">↗</span></article>
+        <article class="family family-fruity"><span class="family-symbol">❋</span><div><h3>Fruity</h3><p>The Playful Creative</p></div><span class="family-arrow">↗</span></article>
+      </div>
+    </section>
+
+    <section class="memory" id="memory">
+      <div class="memory-image"><img src="assets/memory-discovery-set.webp" alt="Four NeuScents fragrances in the Memory Collection discovery set"><span>THE MEMORY COLLECTION · DISCOVERY SET</span></div>
+      <div class="memory-copy"><p class="eyebrow">Give a feeling, beautifully wrapped</p><h2>For the moments<br>they’ll <em>keep.</em></h2><p>A NeuScents gift is a small way to say: I know you. Choose a fragrance, add a note of your own, and let the memory do the rest.</p><a class="button button-light" href="#gift-details">Explore memory gifting <span>↗</span></a><div class="gift-detail" id="gift-details"><span>GIFT NOTES</span><p>Personalised bottles · Thoughtful gift cards · Keepsake packaging</p></div></div>
+    </section>
+
+    <section class="personalise">
+      <div class="personalise-copy"><p class="eyebrow">Make it unmistakably theirs</p><h2>A name, a memory,<br><em>a little more meaning.</em></h2><p>Choose a fragrance and give it a name that means something to you. A favourite place, a person you love, a moment you never want to lose.</p><a href="#contact" class="under-link">Make it personal <span>↗</span></a></div>
+      <div class="personalise-image"><img src="assets/signature-bottle.webp" alt="Close view of the NeuScents bottle, with accurate brand spelling"><span class="personalise-label"><small>NEUSCENTS · YOUR MEMORY COLLECTION</small><strong>Your story here</strong><i>EAU DE PARFUM</i></span><span class="personalise-note">A NAME THAT MEANS SOMETHING TO YOU</span></div>
+    </section>
+
+    <section class="everyday">
+      <div class="everyday-copy"><p class="eyebrow">A little everyday magic</p><h2>NeuScents<br><em>Everyday.</em></h2><p>For early starts, long lunches, new plans and everything in between. A more playful way to find the fragrance that feels like you.</p><a class="button button-dark" href="#contact">Meet NeuScents Everyday <span>↗</span></a></div>
+      <div class="everyday-price"><span>YOUR EVERYDAY SCENT</span><strong>£35</strong><i>50 ml · Eau de parfum</i><div class="price-rule"></div><p>Easy to wear. Made to feel like yours.</p></div>
+      <div class="everyday-swatch" aria-hidden="true"><span class="swatch-orbit orbit-one"></span><span class="swatch-orbit orbit-two"></span><span class="swatch-core">N.</span><span class="swatch-note">A NEW LITTLE RITUAL</span></div>
+    </section>
+
+    <section class="world">
+      <div class="world-image"><img src="assets/boutique.webp" alt="Warm NeuScents fragrance boutique with a central discovery table"><span>COME FIND YOURS</span></div>
+      <div class="world-copy"><p class="eyebrow">A place to take your time</p><h2>Welcome to<br>our <em>world.</em></h2><p>Step into the NeuScents fragrance library. Explore by mood, memory or the notes you’re drawn to, and find a new favourite at your own pace.</p><a class="under-link" href="#contact">Visit the fragrance library <span>↗</span></a><div class="world-address"><span>NEUSCENTS FRAGRANCE LIBRARY</span><strong>Manchester</strong><i>Find your story in scent</i></div></div>
+    </section>
+
+    <section class="newsletter" id="contact"><div><p class="eyebrow">A note from NeuScents</p><h2>Lovely things,<br><em>every now and then.</em></h2><p>New fragrances, little stories and thoughtful gifts. Only when we have something worth sharing.</p></div><form class="newsletter-form"><label for="email">YOUR EMAIL ADDRESS</label><div class="email-row"><input type="email" id="email" placeholder="you@somewhere.com" required><button aria-label="Sign up for NeuScents notes">↗</button></div><span class="form-message" aria-live="polite">No noise. Just notes you’ll love.</span></form></section>
   </main>
-  <footer class="footer"><div class="footer-top"><a class="wordmark footer-mark" href="#home">neu<span>scents</span><i>®</i></a><p>Fragrance for the parts of you<br>that words can’t quite describe.</p><a class="footer-address" href="#contact">Come find us<br>New Cathedral Street<br>Manchester, M1 1AD ↗</a></div><div class="footer-bottom"><span>© 2025 NEUSCENTS · MADE WITH FEELING IN MANCHESTER</span><div><a href="#contact">Instagram ↗</a><a href="#contact">Shipping & returns</a><a href="#contact">Privacy</a></div></div></footer>
-  <div class="toast" role="status" aria-live="polite"></div>
+
+  <footer class="footer"><div class="footer-main"><a class="wordmark footer-mark" href="#home">NeuScents<span>®</span></a><p>Find the feeling.<br>Keep the memory.</p><div class="footer-links"><a href="#collection">The collection</a><a href="#finder">Scent finder</a><a href="#memory">Memory gifting</a><a href="#story">Our world</a></div><a class="footer-contact" href="#contact">Stay in the know <span>↗</span></a></div><div class="footer-bottom"><span>© 2026 NEUSCENTS · MADE WITH FEELING IN MANCHESTER</span><span>FRAGRANCE FOR EVERY VERSION OF YOU</span></div></footer>
   <script src="script.js"></script>
 </body>
 </html>

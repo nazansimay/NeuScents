@@ -1,3 +1,57 @@
-const menuToggle=document.querySelector('.menu-toggle');const nav=document.querySelector('.nav');menuToggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuToggle.setAttribute('aria-expanded',open);menuToggle.textContent=open?'×':'☰'});nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');menuToggle.setAttribute('aria-expanded','false');menuToggle.textContent='☰'}));
-const questions=[{title:'What would you like your scent to feel like?',choices:['Warm & comforting','Fresh & full of possibility','Romantic & a little nostalgic','Bold & unapologetically me']},{title:'Pick a moment you’d bottle.',choices:['A slow Sunday morning','The last light of a summer evening','Getting ready for somewhere special','A walk somewhere wild and green']},{title:'Which notes feel like home?',choices:['Soft woods & amber','Citrus & green things','Rose & skin musk','Spice & dark fruit']}];let questionIndex=0;let answers=[];const question=document.querySelector('#question'),choices=document.querySelector('#choices'),result=document.querySelector('#result');function renderQuestion(){const item=questions[questionIndex];question.textContent=item.title;choices.innerHTML=item.choices.map(choice=>`<button data-answer="${choice}">${choice}<span>↗</span></button>`).join('');document.querySelectorAll('.progress-step').forEach((step,index)=>step.classList.toggle('active',index===questionIndex))}choices.addEventListener('click',event=>{const button=event.target.closest('button[data-answer]');if(!button)return;answers.push(button.dataset.answer);if(questionIndex<questions.length-1){questionIndex++;renderQuestion()}else{const picks=answers.join(' ').toLowerCase();const recommendation=picks.includes('fresh')||picks.includes('citrus')||picks.includes('sunday')?'Sunday, Somewhere':picks.includes('bold')||picks.includes('spice')||picks.includes('special')?'Velvet Hours':'The Afterglow';choices.hidden=true;question.textContent='We have a feeling about you.';result.hidden=false;result.innerHTML=`Your notes lead somewhere lovely. Meet<br><strong>${recommendation}</strong><br><a class="text-link" href="#collection">Explore your match ↗</a>`;document.querySelectorAll('.progress-step').forEach(step=>step.classList.add('active'))}});
-const toast=document.querySelector('.toast');let toastTimer;function showToast(message){toast.textContent=message;toast.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove('show'),2200)}let bagCount=0;document.querySelectorAll('.quick-add').forEach(button=>button.addEventListener('click',event=>{event.preventDefault();bagCount++;document.querySelector('.bag-count').textContent=bagCount;showToast(`${button.dataset.product} added to your bag`)}));document.querySelector('.bag').addEventListener('click',()=>showToast(bagCount?`You have ${bagCount} ${bagCount===1?'fragrance':'fragrances'} in your bag`:'Your bag is waiting for a little something.'));document.querySelector('.newsletter-form').addEventListener('submit',event=>{event.preventDefault();const email=document.querySelector('#email');document.querySelector('.form-message').textContent=`You’re on the list. Keep an eye on ${email.value}.`;event.target.reset()});
+const menuToggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('.nav');
+
+menuToggle.addEventListener('click', () => {
+  const isOpen = nav.classList.toggle('open');
+  menuToggle.setAttribute('aria-expanded', String(isOpen));
+  menuToggle.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
+  menuToggle.querySelector('i').textContent = isOpen ? '×' : '＋';
+});
+
+nav.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => {
+  nav.classList.remove('open');
+  menuToggle.setAttribute('aria-expanded', 'false');
+  menuToggle.setAttribute('aria-label', 'Open navigation');
+  menuToggle.querySelector('i').textContent = '＋';
+}));
+
+const choices = document.querySelector('#choices');
+const question = document.querySelector('#question');
+const result = document.querySelector('#result');
+const resetFinder = document.querySelector('#reset-finder');
+const stepLabel = document.querySelector('#step-label');
+
+choices.addEventListener('click', (event) => {
+  const choice = event.target.closest('button[data-family]');
+  if (!choice) return;
+  const family = choice.dataset.family;
+  choices.hidden = true;
+  question.textContent = 'A lovely place to begin.';
+  stepLabel.textContent = 'YOUR FIRST NOTE';
+  result.replaceChildren();
+  const intro = document.createElement('span');
+  intro.textContent = 'Your mood is drawn to';
+  const name = document.createElement('strong');
+  name.textContent = family;
+  const detail = document.createElement('small');
+  detail.textContent = 'Explore this family in the NeuScents fragrance library.';
+  result.append(intro, name, detail);
+  result.hidden = false;
+  resetFinder.hidden = false;
+});
+
+resetFinder.addEventListener('click', () => {
+  choices.hidden = false;
+  result.hidden = true;
+  resetFinder.hidden = true;
+  question.textContent = 'What would you like your fragrance to feel like?';
+  stepLabel.textContent = 'ONE QUESTION';
+});
+
+const newsletterForm = document.querySelector('.newsletter-form');
+newsletterForm.addEventListener('submit', (event) => {
+  event.preventDefault();
+  const email = document.querySelector('#email');
+  document.querySelector('.form-message').textContent = `You’re on the list. Keep an eye on ${email.value}.`;
+  newsletterForm.reset();
+});
