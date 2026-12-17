@@ -44,20 +44,17 @@
     </section>
 
     <section class="finder" id="finder">
-      <div class="finder-aside"><span class="eyebrow">A little intuition goes a long way</span><h2>Meet your<br><em>kind of scent.</em></h2><p>Choose the feeling you want to carry. We’ll point you towards a fragrance family to explore.</p><div class="finder-aside-note"><span>✳</span> A small moment for yourself</div></div>
+      <div class="finder-aside"><span class="eyebrow">A little intuition goes a long way</span><h2>Follow a<br><em>feeling back.</em></h2><p>Five small questions about the moments, people and places that stay with you.</p><div class="finder-aside-note"><span>✳</span> Your memories, in your own words</div></div>
       <div class="finder-card">
-        <div class="finder-top"><span>THE SCENT FINDER</span><span id="step-label">ONE QUESTION</span></div>
-        <h3 id="question">What would you like your fragrance to feel like?</h3>
-        <div class="choices" id="choices">
-          <button data-family="Gourmand">Warm and comforting <span>↗</span></button>
-          <button data-family="Fresh">Fresh and full of possibility <span>↗</span></button>
-          <button data-family="Floral">Romantic and a little nostalgic <span>↗</span></button>
-          <button data-family="Oriental / Amber">Bold and unapologetically you <span>↗</span></button>
-          <button data-family="Woody">Grounded and quietly confident <span>↗</span></button>
-          <button data-family="Fruity">Playful and full of colour <span>↗</span></button>
+        <div class="finder-top"><span>THE MEMORY QUESTIONNAIRE</span><span id="step-label">QUESTION 1 OF 5</span></div>
+        <div class="quiz-progress" role="progressbar" aria-label="Questionnaire progress" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1"><span id="progress-fill"></span></div>
+        <h3 id="question">Which childhood memory would you most like to revisit?</h3>
+        <div class="choices" id="choices" aria-label="Answer choices"></div>
+        <div class="quiz-controls" id="quiz-controls">
+          <button class="quiz-back" id="previous-question" type="button" disabled>← <span>Previous</span></button>
+          <button class="quiz-next" id="next-question" type="button" disabled>Continue <span>↗</span></button>
         </div>
         <div class="finder-result" id="result" hidden aria-live="polite"></div>
-        <button class="reset-finder" id="reset-finder" hidden>Start again <span>↺</span></button>
       </div>
     </section>
 
